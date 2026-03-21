@@ -1,32 +1,37 @@
-# Hi, I'm Rahul 👋
+# Hey, I'm Rahul Srinivas 👋
 
-🎓 Master of Computer Science (Advanced Entry) — University of Sydney
-🌏 Originally from India, based in Sydney
-🤖 Focused on AI & Machine Learning
-🌱 Currently building my skills in Python, ML and deep learning
-💬 Fluent in English, Hindi and Tamil
+🎓 Master of Computer Science (Advanced Entry) — University of Sydney  
+🌏 Based in Sydney, originally from India  
+🤖 Passionate about AI & Machine Learning  
+🌱 Currently grinding through Python, ML fundamentals and Deep Learning  
+🎯 Goal: Machine Learning Engineer by graduation  
+
+---
+
+### 🛠️ What I'm learning
+- Python & Data Science fundamentals
+- Machine Learning algorithms
+- Deep Learning & Neural Networks
+- Git & software engineering practices
 
 ---
 
-### What I'm working on
-- Learning Python and ML fundamentals
-- Building real projects in AI and Data Science
-- Growing toward a Machine Learning Engineer role
+### 📚 Current focus
+- CS50P — Harvard Python course
+- Building real projects in AI/ML
+- Daily coding practice
 
 ---
-📫 Reach me at: rahulsrinivasselvaraju@gmail.com
 
-<!--
-**rahulsrinivas2003/rahulsrinivas2003** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💬 Languages
+🗣️ English · Hindi · Tamil · Marathi
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 Reach me
+📧 rahulsrinivasselvaraju@gmail.com  
+
+
+---
+
+⚡ *"Every expert was once a beginner. The grind starts now."*
